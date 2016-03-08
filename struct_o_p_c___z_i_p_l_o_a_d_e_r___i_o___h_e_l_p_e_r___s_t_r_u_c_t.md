@@ -1,0 +1,34 @@
+OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT
+opcIO\_t
+\*
+opcIO\_t\* OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT::io
+io
+opcZipInflateState
+opcZipInflateState OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT::inflateState
+inflateState
+opcFileRawBuffer
+opcFileRawBuffer OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT::rawBuffer
+rawBuffer
+opcZipSegmentInfo\_t
+opcZipSegmentInfo\_t OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT::info
+info
+OPC\_FILERAWBUFFER\_STRUCT
+state
+OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT
+io
+rawBuffer
+info
+inflateState
+OPC\_ZIPINFLATESTATE\_STRUCT
+OPC\_FILERAWSTATE\_STRUCT
+OPC\_ZIP\_SEGMENT\_INFO\_STRUCT
+OPC\_IO\_STRUCT
+state
+OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT
+inflateState
+OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT
+info
+OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT
+io
+OPC\_ZIPLOADER\_IO\_HELPER\_STRUCT
+rawBuffer

@@ -1,0 +1,11 @@
+OPC\_CONTAINER\_EXTENSION\_STRUCT
+xmlChar \*
+xmlChar\* OPC\_CONTAINER\_EXTENSION\_STRUCT::extension
+extension
+const xmlChar \*
+const xmlChar\* OPC\_CONTAINER\_EXTENSION\_STRUCT::type
+type
+OPC\_CONTAINER\_EXTENSION\_STRUCT
+extension
+OPC\_CONTAINER\_EXTENSION\_STRUCT
+type
