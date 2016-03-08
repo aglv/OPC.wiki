@@ -1,6 +1,0 @@
-OPC\_CONTAINER\_TYPE\_STRUCT
-xmlChar \*
-xmlChar\* OPC\_CONTAINER\_TYPE\_STRUCT::type
-type
-OPC\_CONTAINER\_TYPE\_STRUCT
-type

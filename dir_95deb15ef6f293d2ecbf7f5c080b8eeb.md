@@ -1,2 +1,0 @@
-config/opc
-config.h

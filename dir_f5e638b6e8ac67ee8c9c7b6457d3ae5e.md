@@ -1,2 +1,0 @@
-config/mce
-config.h
